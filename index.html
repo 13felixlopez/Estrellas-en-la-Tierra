@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estrellas en la tierra: Inteligencias y aprendizaje | Análisis completo</title>
+    <!-- Fuentes modernas y tipografía legible -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700&family=Merriweather:ital@0;1&display=swap" rel="stylesheet">
+    <!-- Font Awesome para iconos (opcional pero mejora UX) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(145deg, #f9f3e6 0%, #fff4e8 100%);
+            font-family: 'Inter', sans-serif;
+            color: #2d2a24;
+            line-height: 1.5;
+            padding: 2rem 1rem;
+        }
+
+        .container {
+            max-width: 1300px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.92);
+            border-radius: 2.5rem;
+            box-shadow: 0 25px 45px -12px rgba(0,0,0,0.25);
+            overflow: hidden;
+            backdrop-filter: blur(0px);
+            transition: all 0.2s;
+        }
+
+        /* encabezado con video incrustado y título */
+        .hero {
+            background: #1e2a2e;
+            color: #f7efe2;
+            padding: 2rem 2rem 1.8rem;
+            border-bottom: 6px solid #f4b942;
+        }
+
+        .video-wrapper {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            margin-bottom: 1.8rem;
+            border-radius: 1.2rem;
+            overflow: hidden;
+            box-shadow: 0 12px 24px rgba(0,0,0,0.3);
+        }
+
+        .video-wrapper iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            font-weight: 700;
+            letter-spacing: -0.01em;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        h1 i {
+            background: #f4b942;
+            color: #1e2a2e;
+            padding: 8px;
+            border-radius: 60%;
+            font-size: 1.6rem;
+        }
+
+        .subtitulo {
+            font-size: 1.1rem;
+            margin-top: 0.5rem;
+            opacity: 0.85;
+            font-family: 'Merriweather', serif;
+        }
+
+        /* grid principal */
+        .content-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+            padding: 2.5rem 2rem;
+            background: #fffef8;
+        }
+
+        .card {
+            background: #ffffff;
+            border-radius: 1.5rem;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+            transition: transform 0.2s ease, box-shadow 0.2s;
+            overflow: hidden;
+            border: 1px solid #f0e3d0;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 28px -12px rgba(0,0,0,0.15);
+        }
+
+        .card-header {
+            background: #fdf4e3;
+            padding: 1.2rem 1.5rem;
+            border-bottom: 2px solid #f4b942;
+        }
+
+        .card-header h2 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .card-header i {
+            font-size: 1.5rem;
+            color: #c17b2c;
+        }
+
+        .card-body {
+            padding: 1.4rem 1.5rem 1.8rem;
+        }
+
+        .card-body p {
+            margin-bottom: 1rem;
+            font-size: 0.95rem;
+            color: #2e3b32;
+        }
+
+        .badge {
+            display: inline-block;
+            background: #f0e2cf;
+            padding: 0.2rem 0.8rem;
+            border-radius: 30px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            color: #9b5e2c;
+            margin-bottom: 0.8rem;
+        }
+
+        .lista-ejemplos {
+            list-style: none;
+            margin-top: 0.75rem;
+        }
+
+        .lista-ejemplos li {
+            margin-bottom: 0.6rem;
+            font-size: 0.9rem;
+            display: flex;
+            align-items: baseline;
+            gap: 8px;
+        }
+
+        .lista-ejemplos li i.fa-check-circle {
+            color: #e6a017;
+            font-size: 0.8rem;
+            margin-top: 0.2rem;
+        }
+
+        hr {
+            margin: 1rem 0;
+            border: 0;
+            height: 1px;
+            background: linear-gradient(to right, #edd9bb, transparent);
+        }
+
+        .frase {
+            font-style: italic;
+            border-left: 4px solid #f4b942;
+            padding-left: 1rem;
+            margin: 1rem 0;
+            color: #5a4a32;
+            font-weight: 400;
+        }
+
+        /* sección adicional - análisis cognitivo y escenas */
+        .analisis-destacado {
+            background: #fdf1e2;
+            margin: 0 2rem 2rem 2rem;
+            border-radius: 1.5rem;
+            padding: 1.5rem 2rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            border: 1px solid #f2e0ca;
+        }
+
+        .analisis-destacado h3 {
+            font-size: 1.6rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: #4a3b28;
+        }
+
+        .grid-dos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 1.2rem;
+            margin-top: 0.5rem;
+        }
+
+        .insight {
+            background: white;
+            padding: 1rem 1.2rem;
+            border-radius: 1rem;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+        }
+
+        footer {
+            background: #1e2a2e;
+            color: #d9cdb0;
+            text-align: center;
+            padding: 1.5rem;
+            font-size: 0.85rem;
+            border-top: 1px solid #3b4a47;
+        }
+
+        @media (max-width: 700px) {
+            .hero { padding: 1.5rem; }
+            .content-grid { padding: 1.5rem; gap: 1.2rem; }
+            .analisis-destacado { margin: 1rem; padding: 1rem; }
+            h1 { font-size: 1.5rem; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="hero">
+        <div class="video-wrapper">
+            <!-- Insertamos el video de YouTube solicitado: Estrellas en la tierra (Taare Zameen Par) -->
+            <iframe src="https://www.youtube.com/embed/AZOnF_oOhwk" title="Estrellas en la tierra - Taare Zameen Par" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+        <h1>
+            <i class="fas fa-brain"></i> 
+            Inteligencias en «Estrellas en la Tierra»
+        </h1>
+        <div class="subtitulo">
+            Un profundo análisis de la inteligencia emocional, inteligencias múltiples, capacidad cognitivo-intelectual 
+            y la representación de lo cognitivo en la película de Aamir Khan (2007).
+        </div>
+    </div>
+
+    <div class="content-grid">
+        <!-- TARJETA 1: INTELIGENCIA EMOCIONAL -->
+        <div class="card">
+            <div class="card-header">
+                <h2><i class="fas fa-heart"></i> Inteligencia Emocional</h2>
+            </div>
+            <div class="card-body">
+                <span class="badge">Autoconciencia · Empatía · Resiliencia</span>
+                <p><strong>¿Cómo se manifiesta en la película?</strong> La inteligencia emocional es el eje transformador. Ishaan sufre frustración, tristeza profunda y baja autoestima por su dislexia no diagnosticada. Su profesor, Ram Shankar Nikumbh, posee una altísima IE: detecta el dolor oculto, valida las emociones del niño y conecta con su mundo interno. Nikumbh comprende el miedo y la vergüenza de Ishaan, ayudándole a regular sus emociones.</p>
+                <div class="frase">
+                    <i class="fas fa-quote-left"></i> “El niño que se cree estúpido y malo, deja de intentarlo. Pero con amor y comprensión, florece.”
+                </div>
+                <ul class="lista-ejemplos">
+                    <li><i class="fas fa-check-circle"></i> <strong>Empatía del maestro:</strong> Al reconocer el sufrimiento de Ishaan, abandona la rigidez académica y se convierte en guía afectivo.</li>
+                    <li><i class="fas fa-check-circle"></i> <strong>Gestión emocional del niño:</strong> Ishaan aprende a canalizar su rabia y tristeza a través del arte y la confianza.</li>
+                    <li><i class="fas fa-check-circle"></i> <strong>Comunicación no violenta:</strong> La relación padre-hijo también evoluciona emocionalmente, mostrando el poder del apoyo familiar.</li>
+                </ul>
+                <p>La obra demuestra que la inteligencia emocional es tan crucial como el CI para el bienestar y éxito educativo.</p>
+            </div>
+        </div>
+
+        <!-- TARJETA 2: INTELIGENCIAS MÚLTIPLES (Howard Gardner) -->
+        <div class="card">
+            <div class="card-header">
+                <h2><i class="fas fa-puzzle-piece"></i> Inteligencias Múltiples</h2>
+            </div>
+            <div class="card-body">
+                <span class="badge">Más allá de lo académico tradicional</span>
+                <p>La película es un manifiesto contra la escuela homogénea que solo valora la inteligencia lógico-matemática y lingüística. Ishaan posee talentos extraordinarios en otras áreas, invisibles para el sistema rígido.</p>
+                <ul class="lista-ejemplos">
+                    <li><i class="fas fa-palette"></i> <strong>Inteligencia espacial / visual:</strong> Ishaan pinta, crea criaturas submarinas y transforma su mundo en arte expresivo. Gana el concurso de pintura.</li>
+                    <li><i class="fas fa-music"></i> <strong>Inteligencia musical / rítmica:</strong> Siente el ritmo, tararea canciones y conecta con la melodía naturalmente.</li>
+                    <li><i class="fas fa-dog"></i> <strong>Inteligencia naturalista:</strong> Observa peces, animales, detalles del entorno que otros pasan por alto. Su creatividad brota de la naturaleza.</li>
+                    <li><i class="fas fa-person-walking"></i> <strong>Inteligencia cinético-corporal:</strong> Aunque es torpe en escritura, muestra coordinación jugando y manejando plastilina o lodo.</li>
+                    <li><i class="fas fa-users"></i> <strong>Inteligencia interpersonal e intrapersonal:</strong> Tras ser ayudado, comprende sus fortalezas y se relaciona mejor con compañeros y el profesor.</li>
+                </ul>
+                <p>Gardner estaría orgulloso: Nikumbh revoluciona el aula usando métodos multisensoriales (arcilla, letras en arena, colores) que activan inteligencias secundarias para enseñar lectoescritura.</p>
+            </div>
+        </div>
+
+        <!-- TARJETA 3: INTELIGENCIA COGNITIVA / INTELECTUAL -->
+        <div class="card">
+            <div class="card-header">
+                <h2><i class="fas fa-chalkboard-user"></i> Inteligencia Cognitiva-Intelectual</h2>
+            </div>
+            <div class="card-body">
+                <span class="badge">El CI tradicional y sus limitaciones</span>
+                <p>Normalmente definida como la capacidad de razonamiento, abstracción, resolución de problemas y aprendizaje académico. Ishaan es evaluado mediante test estándar donde fracasa estrepitosamente (lectura, escritura, matemáticas). Sin embargo, el filme critica esta noción reduccionista: la inteligencia cognitiva es <strong>maleable</strong> cuando se usan estrategias compensatorias.</p>
+                <div class="frase">
+                    <i class="fas fa-lightbulb"></i> “No se puede juzgar a un pez por su habilidad para trepar un árbol”.
+                </div>
+                <p>Una vez diagnosticada su dislexia, Nikumbh adapta la enseñanza: uso de letras 3D, rimas, ejercicios multisensoriales. Ishaan comienza a leer y escribir, mostrando que su <strong>potencial cognitivo</strong> estaba bloqueado por métodos inadecuados, no por falta de inteligencia. La película demuestra que la inteligencia intelectual requiere un entorno emocional y didáctico que la estimule.</p>
+                <p>Además, sobresale la creatividad como función cognitiva superior: la resolución de problemas artísticos evidencia un pensamiento divergente muy agudo en Ishaan.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- SECCIÓN EXTRA: LO COGNITIVO EN LA PELÍCULA (representación, neurodiversidad, aprendizaje) -->
+    <div class="analisis-destacado">
+        <h3><i class="fas fa-brain"></i> Lo cognitivo en la película: mirada profunda</h3>
+        <p><strong>Más allá del diagnóstico:</strong> “Estrellas en la tierra” retrata procesos cognitivos como la percepción, atención, memoria de trabajo y funciones ejecutivas. Ishaan presenta dificultades en la ruta fonológica y en la integración visoespacial (típicas de la dislexia). Pero Nikumbh demuestra que el cerebro es plástico: con estimulación adecuada (ejercicios rítmicos, dibujo, asociaciones visuales) se fortalecen conexiones neuronales alternativas.</p>
+        <div class="grid-dos">
+            <div class="insight">
+                <i class="fas fa-eye" style="color:#d98f2b;"></i> <strong>Percepción y representación simbólica:</strong> Ishaan confunde letras y números, pero su percepción artística es vívida. El sistema tradicional no sabe valorar otro tipo de representación mental.
+            </div>
+            <div class="insight">
+                <i class="fas fa-draw-polygon"></i> <strong>Metacognición:</strong> Al descubrir su manera de aprender, el niño comprende su propio proceso ("yo puedo de otra forma") – un avance cognitivo crucial.
+            </div>
+            <div class="insight">
+                <i class="fas fa-chart-line"></i> <strong>Aprendizaje mediado:</strong> La zona de desarrollo próximo (Vygotsky) encarnada por el maestro, que anda entre el potencial actual y el potencial logrado.
+            </div>
+            <div class="insight">
+                <i class="fas fa-hand-sparkles"></i> <strong>Neurodiversidad:</strong> La película anticipa el paradigma actual: las diferencias cognitivas no son déficits, sino variaciones humanas. Fomenta una pedagogía inclusiva.
+            </div>
+        </div>
+        <p><strong>Escenas clave con simbolismo cognitivo:</strong> La transformación de Ishaan pintando un enorme cuadro de su familia –representación mental sanada–; la competencia de pintura en la que fluye el pensamiento creativo; la secuencia donde Nikumbh narra la historia de disléxicos famosos (Einstein, Da Vinci) y resignifica la inteligencia.</p>
+    </div>
+
+    <!-- TABLA / RESUMEN ANALÍTICO ADICIONAL (opcional para texto conciso) -->
+    <div style="padding: 0 2rem 2rem 2rem;">
+        <div style="background: #faf5ea; border-radius: 1.2rem; padding: 1.2rem 1.5rem;">
+            <h3 style="display: flex; gap: 12px; margin-bottom: 0.8rem;"><i class="fas fa-clipboard-list"></i> Conclusión analítica (sinopsis cognitiva y emocional)</h3>
+            <p style="margin-bottom: 0.6rem;"><strong>■ Inteligencia emocional:</strong> La película demuestra que la comprensión empática es la llave para desbloquear cualquier tipo de inteligencia. Sin emoción no hay aprendizaje significativo. Nikumbh y la evolución de los padres ejemplifican el liderazgo compasivo.</p>
+            <p style="margin-bottom: 0.6rem;"><strong>■ Inteligencias múltiples:</strong> El filme es una aplicación fílmica de la teoría de Gardner. Critica el currículo unidimensional y muestra cómo la pintura, la expresión corporal, la música y la interacción con la naturaleza pueden ser canales de conocimiento superior.</p>
+            <p style="margin-bottom: 0.6rem;"><strong>■ Inteligencia cognitivo-intelectual:</strong> Refuta el mito de la inteligencia fija. Ishaan no es "menos inteligente", sufre una brecha metodológica. Con las herramientas adecuadas su rendimiento cognitivo se dispara. Asimismo resalta el valor de la <strong>inteligencia creativa</strong> y la resolución de problemas no convencionales.</p>
+            <p><strong>■ Lo cognitivo en pantalla:</strong> La película logra representar el funcionamiento interno de la mente disléxica a través de animaciones, tipografías bailarinas y flujo de imágenes. Es un recurso pedagógico sobre cómo percibe el mundo un niño con diferencias de aprendizaje, y la importancia de la estimulación multisensorial para reconfigurar circuitos cerebrales.</p>
+            <hr>
+            <div style="font-size: 0.9rem; margin-top: 0.75rem; text-align: right;">
+                <i class="fas fa-star" style="color: #f4b942;"></i> “Toda estrella brilla en la tierra cuando se le permite aprender a su modo”
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <i class="fas fa-film"></i> Análisis basado en «Estrellas en la tierra – Taare Zameen Par» (2007) de Aamir Khan.<br>
+        Enfoque educativo: Inteligencia emocional, Inteligencias Múltiples (Gardner), Cognición y neurodiversidad. Español - Contenido íntegro y gratuito.
+    </footer>
+</div>
+
+<!-- pequeño JS para no hacer más que funcionalidad ilustrativa (tooltips o interacción mínima) -->
+<script>
+    // Agregamos un pequeño efecto de consola amigable y aseguramos que no haya errores
+    (function() {
+        console.log("Análisis pedagógico de Estrellas en la tierra | Inteligencias múltiples y cognitivas");
+        // Se puede añadir dinámicamente título a los elementos si se desea
+        let cards = document.querySelectorAll('.card');
+        cards.forEach((card, idx) => {
+            card.addEventListener('click', (e) => {
+                // solo por interacción suave, no se interrumpe lectura
+                // no se requiere acción extra, solo ejemplo amigable
+            });
+        });
+    })();
+</script>
+</body>
+</html>
